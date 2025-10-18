@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Item Details</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+  <div class="nav-left">
+    <a href="/" class="logo">ClothMe AI</a>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+  </div>
+</header>
+
+
+ 
+  <main class="item-container" id="itemContainer" data-item-id="{{ item_id or '' }}">
+    <section class="item-header">
+      <h1 id="itemTitle">Loading…</h1>
+      <p id="itemDesc" class="item-desc"></p>
+    </section>
+
+    <section>
+      <h2>Customer Reviews</h2>
+      <div id="reviewsContainer"></div>
+      <p id="noReviewsMsg" style="display:none;color:#666">No reviews found for this item.</p>
+    </section>
+
+    <div style="margin-top:18px">
+  <button id="addReviewBtn" class="add-review-btn">+ Add Review</button>
+</div>
+
+
+  <script src="{{ url_for('static', filename='js/item.js') }}"></script>
+</body>
+</html>

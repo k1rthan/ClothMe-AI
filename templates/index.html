@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clothing Catalog</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</head>
+<body>
+    
+  <!-- Navbar -->
+  <header class="navbar">
+  <div class="nav-left">
+    <a href="/" class="logo">ClothMe AI</a>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+  </div>
+</header>
+
+
+  <header class="site-header">
+  <h1>Clothing Catalog</h1>
+  <div class="controls">
+    <input id="searchId" type="text" placeholder="🔍 Search for clothing..." />
+    <button id="searchBtn">Search</button>
+    <select id="categorySelect">
+      <option value="">All categories</option>
+    </select>
+  </div>
+</header>
+
+<h2 class="featured-title">Featured Items</h2>
+<p id="resultInfo" class="summary"></p>
+<div id="grid" class="grid"></div>
+
+
+  <!-- Results Info -->
+  <p id="resultInfo" class="summary"></p>
+
+  <!-- Grid for clothing items -->
+  <main>
+    <section id="grid" class="grid"></section>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <button id="prevBtn">Previous</button>
+      <span id="pageInfo"></span>
+      <button id="nextBtn">Next</button>
+    </div>
+  </main>
+
+</body>
+</html>
